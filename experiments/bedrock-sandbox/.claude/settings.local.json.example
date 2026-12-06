@@ -1,0 +1,5 @@
+{
+  "env": {
+    "AWS_BEARER_TOKEN_BEDROCK": "paste-your-bedrock-api-key-here"
+  }
+}
