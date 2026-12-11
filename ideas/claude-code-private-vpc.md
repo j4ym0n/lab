@@ -6,6 +6,9 @@
 - It's the enterprise pattern for "AI coding agent on private infrastructure", the setup clients will ask an FDE / GenAI consultant to stand up and defend to their security team.
 - It's the natural next step after [bedrock-sandbox](../experiments/bedrock-sandbox/), which runs Claude Code on Bedrock from my Mac using a long-lived API key.
 - It maps directly to governance work: managed settings, hooks, permissions and sandboxing on a box I control.
+- **What it doesn't do:** it's not a personal productivity or privacy upgrade. For my own use it does what bedrock-sandbox already does, for ~$35–60/mo more. The only practical extra is an always-on remote box for long jobs.
+- **Privacy, honestly:** the gain is marginal for one person. AWS makes the same no-training, no-sharing commitments whether calls come from my Mac or from inside the VPC, and traffic is already encrypted. PrivateLink matters for enterprise compliance and network control, not for me. It also puts my files on one more machine. The real privacy steps are Bedrock over the consumer plan (already done) and a self-hosted model (the separate GPU idea in IDEAS.md).
+- **Do it for portfolio and consulting, not for privacy.**
 - I chose it over OpenClaw (2026-12-11). OpenClaw's sandbox is off by default, it had prompt-injection CVEs in 2026 (e.g. CVE-2026-35650) and its third-party skills have shipped malware.
 
 **Target architecture:**
