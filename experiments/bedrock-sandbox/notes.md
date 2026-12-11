@@ -8,6 +8,7 @@ What differs from Anthropic's own platform, and setup friction worth warning cli
 - Billing payment-preferences page failed to load at first; adding the card via Payment methods worked.
 - New Bedrock console has no "Model access" page; access is per model in the Model catalog.
 - Budgets only alert, they don't cap spend.
+- **IAM users can't see costs by default**, even with AdministratorAccess. Cost Explorer shows "IAM user access not activated" until the root user turns on Account → *IAM user and role access to Billing information*. Unrelated to Bedrock quotas, but a common first-day confusion for clients.
 
 ## Platform differences vs Anthropic API
 - **Price:** ~10% premium on cross-region rates in the console (Sonnet 5.5 $2.20/$11 vs $2/$10; Opus 5.5 $4.40/$22 vs $4/$20 per MTok). Console labels these illustrative; verify on the pricing page.
